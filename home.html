@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الصفحة الدراسية - موقع مدرستي</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Cairo", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(270deg, #000000, #1a1a1a, #000000);
+      background-size: 600% 600%;
+      animation: bgMove 10s ease infinite;
+      color: #f5c542;
+      overflow-x: hidden;
+    }
+
+    @keyframes bgMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    header {
+      text-align: center;
+      padding: 25px;
+      font-size: 30px;
+      font-weight: bold;
+      color: gold;
+      background: rgba(255, 215, 0, 0.1);
+      border-bottom: 1px solid gold;
+      box-shadow: 0 0 15px rgba(255, 215, 0, 0.3);
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      background: rgba(255, 215, 0, 0.05);
+      border-bottom: 1px solid gold;
+      padding: 10px 0;
+    }
+
+    nav a {
+      color: gold;
+      text-decoration: none;
+      margin: 10px 15px;
+      font-weight: bold;
+      font-size: 18px;
+      border: 1px solid gold;
+      padding: 8px 18px;
+      border-radius: 25px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      background: gold;
+      color: #000;
+      transform: scale(1.1);
+    }
+
+    section {
+      text-align: center;
+      margin: 60px auto;
+      width: 85%;
+      background: rgba(255, 215, 0, 0.05);
+      border: 1px solid gold;
+      border-radius: 25px;
+      padding: 30px;
+      box-shadow: 0 0 25px rgba(255, 215, 0, 0.15);
+      animation: fadeIn 1.5s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .circle {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 3px solid gold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px auto;
+      color: #888;
+      font-size: 18px;
+      background: #111;
+      box-shadow: 0 0 15px rgba(255, 215, 0, 0.3);
+    }
+
+    h2 {
+      color: gold;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #ccc;
+      font-size: 17px;
+      line-height: 1.8;
+      margin: 10px auto;
+      width: 90%;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      border-top: 1px solid gold;
+      background: rgba(255, 215, 0, 0.05);
+      margin-top: 60px;
+      font-size: 16px;
+      color: #aaa;
+    }
+
+    footer span {
+      color: gold;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <header>🏫 موقع مدرستي</header>
+
+  <nav>
+    <a href="#thanks">شكر وتقدير</a>
+    <a href="#education">أهمية العلم</a>
+    <a href="#clean">النظافة والجمال</a>
+    <a href="#roles">دور الطالب والمعلم والمدير</a>
+    <a href="#about">عن المدرسة</a>
+  </nav>
+
+  <section id="thanks">
+    <div class="circle">ضع الصورة هنا</div>
+    <h2>شكر وتقدير</h2>
+    <p>
+      كل الشكر والتقدير لإدارة المدرسة وعلى رأسهم الأستاذ الفاضل محمد كيلاني  
+      والمعلمين الأفاضل على جهودهم العظيمة في خدمة العملية التعليمية.
+    </p>
+  </section>
+
+  <section id="education">
+    <div class="circle">ضع الصورة هنا</div>
+    <h2>أهمية العلم</h2>
+    <p>
+      العلم هو النور الذي يضيء العقول، وهو أساس النجاح والتقدم.  
+      بالعلم نبني المستقبل ونحقق الطموحات.
+    </p>
+  </section>
+
+  <section id="clean">
+    <div class="circle">ضع الصورة هنا</div>
+    <h2>النظافة والجمال</h2>
+    <p>
+      النظافة سلوك حضاري يعبّر عن وعي الطالب واهتمامه بمدرسته.  
+      فلنجعل مدرستنا دائمًا نظيفة وجميلة.
+    </p>
+  </section>
+
+  <section id="roles">
+    <div class="circle">ضع الصورة هنا</div>
+    <h2>دور الطالب والمعلم والمدير</h2>
+    <p>
+      المدير هو القدوة، والمعلم هو المربي، والطالب هو الأمل.  
+      معًا نصنع بيئة تعليمية متكاملة تقوم على التعاون والاحترام.
+    </p>
+  </section>
+
+  <section id="about">
+    <div class="circle"div>"Screenshot_٢٠٢٥١٠٢٤-١٧٤١٢٣"</div>
+    <h2>عن المدرسة</h2>
+    <p>
+      مدرستنا منارة للعلم والمعرفة، تسعى دائمًا لغرس القيم النبيلة،  
+      وتشجيع الإبداع والتميز بين أبنائها الطلاب.
+    </p>
+  </section>
+
+  <footer>
+    تم صنع وتطويره بواسطة <span>Abo3_^Saber</span> © 2025
+  </footer>
+
+</body>
+</html>

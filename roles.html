@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>دور الطالب والمعلم والمدير</title>
+  <style>
+    body {
+      font-family: "Cairo", sans-serif;
+      background-color: #000;
+      color: #fff;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    /* ====== شريط التنقل ====== */
+    nav {
+      background: #111;
+      padding: 12px 0;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      border-bottom: 2px solid #d4af37;
+      box-shadow: 0 2px 8px rgba(255, 215, 0, 0.3);
+    }
+
+    nav a {
+      color: #ffd700;
+      text-decoration: none;
+      margin: 6px 12px;
+      font-weight: bold;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #fff;
+      transform: scale(1.1);
+    }
+
+    /* ====== المحتوى ====== */
+    .container {
+      padding: 120px 20px 60px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .circle {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 3px solid #ffd700;
+      box-shadow: 0 0 25px rgba(255, 215, 0, 0.6);
+      margin-bottom: 25px;
+    }
+
+    .circle img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    h1 {
+      color: #ffd700;
+      font-size: 28px;
+      margin-bottom: 25px;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    p {
+      max-width: 900px;
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 215, 0, 0.3);
+      padding: 25px;
+      border-radius: 15px;
+      line-height: 2;
+      color: #f5f5f5;
+      text-align: justify;
+      box-shadow: 0 0 15px rgba(255, 215, 0, 0.1);
+      font-size: 17px;
+    }
+
+    footer {
+      background: #111;
+      color: #ffd700;
+      padding: 10px;
+      font-size: 14px;
+      border-top: 2px solid #d4af37;
+      text-align: center;
+    }
+
+    /* ====== موبايل ====== */
+    @media (max-width: 768px) {
+      nav a {
+        font-size: 14px;
+        margin: 5px 8px;
+      }
+      .circle {
+        width: 140px;
+        height: 140px;
+      }
+      h1 {
+        font-size: 22px;
+      }
+      p {
+        font-size: 15px;
+        padding: 20px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      nav {
+        flex-direction: column;
+        padding: 8px 0;
+      }
+      nav a {
+        margin: 4px 0;
+        font-size: 15px;
+      }
+      .container {
+        padding: 100px 15px 50px;
+      }
+      .circle {
+        width: 120px;
+        height: 120px;
+      }
+      h1 {
+        font-size: 20px;
+      }
+      p {
+        font-size: 14px;
+        padding: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html">الرئيسية</a>
+    <a href="thanks.html">شكر وتقدير</a>
+    <a href="education.html">أهمية العلم</a>
+    <a href="clean.html">النظافة والجمال</a>
+    <a href="roles.html">الأدوار</a>
+    <a href="about.html">عن المدرسة</a>
+  </nav>
+
+  <div class="container">
+    <div class="circle">
+      <img src="hhjjf.jpeg" alt="دور الطالب والمعلم والمدير">
+    </div>
+
+    <h1>دور الطالب والمعلم والمدير</h1>
+
+    <p>
+      المدرسة هي بيتنا الثاني الذي يجمعنا على العلم والعمل والنظام، وفيها تتكامل الأدوار بين المدير والمعلم والطالب لتكوين بيئة تعليمية مثالية تسعى نحو النجاح والتقدم.  
+      <br><br>
+      <strong>دور المعلم:</strong> هو القدوة التي تُضيء درب الطلاب، ينشر العلم ويغرس القيم، ويعلّم طلابه كيف يفكرون ويبدعون لا كيف يحفظون فقط. فالمعلم هو رمز العطاء والإخلاص في أداء رسالته السامية.  
+      <br><br>
+      <strong>دور الطالب:</strong> هو قلب المدرسة النابض بالحيوية، يسعى للمعرفة بكل حب واحترام، يلتزم بالنظام ويشارك بفعالية في الأنشطة المختلفة. الطالب الناجح لا يكتفي بالتحصيل الدراسي فقط، بل يطور نفسه في الأخلاق والسلوك والوعي المجتمعي.  
+      <br><br>
+      <strong>دور المدير:</strong> هو القائد الذي ينظم العمل بين الجميع ويخلق بيئة مليئة بالتعاون والاحترام. المدير الناجح هو الذي يقف خلف كل إنجاز ويدعم المعلمين والطلاب بكل حب.  
+      <br><br>
+      عندما تتحد هذه الأدوار الثلاثة، تصبح المدرسة نموذجًا مشرفًا يُحتذى به في العلم والنظام والجمال، وتُخرّج أجيالاً ترفع راية الوطن بكل فخر.
+    </p>
+  </div>
+
+  <footer>تم صنع وتطويره بواسطة Abo3_^Saber</footer>
+</body>
+</html>

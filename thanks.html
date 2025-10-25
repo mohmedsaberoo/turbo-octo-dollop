@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>شكر وتقدير</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Cairo', sans-serif;
+      background: #000;
+      color: #fff;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    /* البار العلوي */
+    nav {
+      background: #111;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      width: 100%;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      border-bottom: 2px solid gold;
+      z-index: 1000;
+      padding: 10px 0;
+    }
+
+    nav a {
+      color: gold;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: black;
+      background: gold;
+      padding: 6px 10px;
+      border-radius: 6px;
+    }
+
+    .container {
+      margin-top: 110px;
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* الدائرة */
+    .circle {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      background: url("hhjjf.jpeg") center/cover no-repeat;
+      border: 3px solid gold;
+      margin-bottom: 20px;
+      box-shadow: 0 0 15px gold;
+    }
+
+    h1 {
+      color: gold;
+      font-size: 24px;
+      margin-bottom: 15px;
+    }
+
+    p {
+      max-width: 90%;
+      text-align: justify;
+      line-height: 1.9;
+      font-size: 16px;
+      background: #111;
+      padding: 15px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(255,215,0,0.2);
+      color: #f5f5f5;
+    }
+
+    /* زر الواتساب */
+    .whatsapp-btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 12px 30px;
+      background: gold;
+      color: black;
+      font-weight: bold;
+      font-size: 18px;
+      border-radius: 30px;
+      text-decoration: none;
+      transition: 0.3s ease;
+      box-shadow: 0 0 10px gold;
+    }
+
+    .whatsapp-btn:hover {
+      background: #d4af37;
+      transform: scale(1.05);
+    }
+
+    footer {
+      margin-top: 40px;
+      padding: 12px;
+      font-size: 14px;
+      color: gold;
+      border-top: 1px solid gold;
+    }
+
+    /* الموبايل */
+    @media (max-width: 600px) {
+      nav a {
+        font-size: 12px;
+        padding: 5px;
+      }
+
+      .circle {
+        width: 120px;
+        height: 120px;
+      }
+
+      h1 {
+        font-size: 20px;
+      }
+
+      p {
+        font-size: 15px;
+        line-height: 1.8;
+      }
+
+      .whatsapp-btn {
+        font-size: 16px;
+        padding: 10px 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">الرئيسية</a>
+    <a href="thanks.html">شكر</a>
+    <a href="education.html">العلم</a>
+    <a href="clean.html">النظافة</a>
+    <a href="roles.html">الأدوار</a>
+    <a href="about.html">عن المدرسة</a>
+  </nav>
+
+  <div class="container">
+    <div class="circle"></div>
+    <h1>شكر وتقدير</h1>
+    <p>
+      نتوجه بخالص الشكر والتقدير لإدارة مدرسة العطف الثانوية المشتركة،  
+      ولكل معلمٍ ومعلمةٍ بذلوا جهدًا في سبيل رفعة طلابهم ونشر العلم والمعرفة.  
+      أنتم صُنّاع الأمل ومصدر الإلهام لكل طالب يسعى لتحقيق أحلامه.  
+      كما نشكر طلابنا الأعزاء الذين يثبتون يومًا بعد يوم أنهم طاقة المستقبل  
+      وعنوان الإبداع والتميز.  
+      فبكم تستمر المسيرة، وبكم يعلو شأن مدرستنا نحو القمة دائمًا بإذن الله.
+    </p>
+
+    <a class="whatsapp-btn" href="https://wa.me/201127503669" target="_blank">📞 اضغط للتواصل معي</a>
+  </div>
+
+  <footer>تم صنع وتطويره بواسطة Abo3_^Saber</footer>
+
+</body>
+</html>

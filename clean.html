@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>النظافة والجمال</title>
+  <style>
+    body {
+      font-family: "Cairo", sans-serif;
+      background: #111;
+      color: #f5f5f5;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    nav {
+      background: #000;
+      padding: 8px;
+      border-bottom: 3px solid #d4af37;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #d4af37;
+      text-decoration: none;
+      margin: 6px 10px;
+      font-weight: bold;
+      font-size: 15px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #fff;
+    }
+
+    .container {
+      padding: 110px 20px 40px;
+    }
+
+    .circle {
+      width: 150px;
+      height: 150px;
+      margin: 20px auto;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 3px solid #d4af37;
+      box-shadow: 0 0 20px rgba(212,175,55,0.5);
+    }
+
+    .circle img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    h1 {
+      color: #d4af37;
+      margin-top: 25px;
+      font-size: 28px;
+      animation: fadeIn 1.5s ease forwards;
+    }
+
+    p {
+      max-width: 850px;
+      margin: 25px auto;
+      line-height: 2;
+      color: #f1f1f1;
+      font-size: 18px;
+      text-align: justify;
+      background: #1a1a1a;
+      padding: 25px;
+      border-radius: 15px;
+      border: 1px solid #d4af37;
+      box-shadow: 0 0 15px rgba(212,175,55,0.2);
+      opacity: 0;
+      animation: typing 3s ease forwards;
+    }
+
+    footer {
+      background: #000;
+      color: #d4af37;
+      padding: 10px;
+      margin-top: 40px;
+      font-size: 14px;
+      border-top: 2px solid #d4af37;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(-10px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    @keyframes typing {
+      0% {opacity: 0; transform: translateY(30px);}
+      50% {opacity: 0.5;}
+      100% {opacity: 1; transform: translateY(0);}
+    }
+
+    @media (max-width: 768px) {
+      nav a {
+        margin: 5px;
+        font-size: 13px;
+      }
+
+      .circle {
+        width: 120px;
+        height: 120px;
+      }
+
+      h1 {
+        font-size: 22px;
+      }
+
+      p {
+        font-size: 16px;
+        padding: 20px;
+      }
+
+      footer {
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html">الرئيسية</a>
+    <a href="thanks.html">شكر وتقدير</a>
+    <a href="education.html">أهمية العلم</a>
+    <a href="clean.html">النظافة والجمال</a>
+    <a href="roles.html">الأدوار</a>
+    <a href="about.html">عن المدرسة</a>
+  </nav>
+
+  <div class="container">
+    <div class="circle">
+      <img src="lblnkl.webp" alt="النظافة والجمال">
+    </div>
+    <h1>النظافة والجمال</h1>
+    <p>
+      النظافة هي مرآة الإنسان وسلوك يدل على رقيه ووعيه، فهي ليست مجرد مظهر خارجي بل تعكس روحًا جميلة
+      تحب النظام والجمال. في مدرستنا العزيزة، نؤمن أن النظافة أساس بيئةٍ صحيةٍ تساعد على التعلم والإبداع،
+      فحين تكون الفصول مرتبة والممرات نظيفة، يشعر الطلاب بالراحة والطمأنينة ويزداد تركيزهم على العلم والمعرفة.
+      <br><br>
+      إن جمال المدرسة لا يكتمل إلا بتعاون الجميع، من طلاب ومعلمين وإدارة، في الحفاظ على نظافتها
+      واحترام مرافقها. فكل ورقة تُرفع من الأرض، وكل جدار يُصان من الكتابة، هو تعبير عن حبنا لمدرستنا
+      وانتمائنا الحقيقي لها. النظافة ليست مسؤولية عاملٍ أو شخصٍ واحد، بل هي واجب جماعي يعكس أخلاقنا
+      وسلوكنا الحضاري.
+      <br><br>
+      لنحرص جميعًا على أن تبقى مدرستنا لؤلؤةً مضيئةً بين المدارس، عنوانًا للجمال والنظام والرقي.
+      ولنجعل شعارنا دائمًا: "بيئة نظيفة.. عقل سليم.. ومستقبل مشرق".
+    </p>
+  </div>
+
+  <footer>تم صنع وتطويره بواسطة Abo3_^Saber</footer>
+</body>
+</html>
